@@ -15,13 +15,20 @@ if('IntersectionObserver' in window){
  if(li.length){var io2=new IntersectionObserver(function(en){en.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{rootMargin:'-38% 0px -38% 0px'});li.forEach(function(x){io2.observe(x)})}
 }else{w.forEach(function(x){x.classList.add('widac','on')})}
 // karteczki
-var ok=d.getElementById('okno'),oc=d.getElementById('okno-c'),dane=d.getElementById('kartki-dane'),ost=null;
-function zamknij(){if(!ok||!ok.classList.contains('on'))return;ok.classList.remove('on');ok.setAttribute('aria-hidden','true');if(ost)ost.focus()}
+// na telefonie: podwojne stukniecie lub stukniecie w trakcie znikania okna nie moze trafic w link "Wiecej o obszarze"
+var ok=d.getElementById('okno'),oc=d.getElementById('okno-c'),dane=d.getElementById('kartki-dane'),ost=null,tOtw=0,tZam=0,tSw=null;
+function zamknij(){if(!ok||!ok.classList.contains('on'))return;ok.classList.remove('on','swieze');clearTimeout(tSw);ok.setAttribute('aria-hidden','true');tZam=Date.now();if(ost)try{ost.focus({preventScroll:true})}catch(e){ost.focus()}}
 if(dane){var K=JSON.parse(dane.textContent);
- d.querySelectorAll('.kartka').forEach(function(k){k.addEventListener('click',function(){var x=K[+k.dataset.k];ost=k;
+ d.querySelectorAll('.kartka').forEach(function(k){k.addEventListener('click',function(e){
+  if(ok.classList.contains('on')||Date.now()-tZam<450){e.preventDefault();return}
+  var x=K[+k.dataset.k];ost=k;
   var h='<span class="nr">'+x.nr+'</span><h3 id="okno-h">'+x.t+'</h3><p style="margin-top:10px;opacity:.85">'+x.p+'</p><ul>'+x.l.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><a class="btn" href="'+x.u+'">Więcej o obszarze</a>';
-  oc.innerHTML=h;ok.querySelector('.in').className='in c'+(+k.dataset.k+1);ok.classList.add('on');ok.setAttribute('aria-hidden','false');ok.querySelector('.zamknij').focus()})});
- ok.addEventListener('click',function(e){if(e.target===ok||e.target.closest('.zamknij'))zamknij()});
+  oc.innerHTML=h;ok.querySelector('.in').className='in c'+(+k.dataset.k+1);ok.querySelector('.in').scrollTop=0;
+  tOtw=Date.now();ok.classList.add('on','swieze');clearTimeout(tSw);tSw=setTimeout(function(){ok.classList.remove('swieze')},600);
+  ok.setAttribute('aria-hidden','false');try{ok.querySelector('.zamknij').focus({preventScroll:true})}catch(e){ok.querySelector('.zamknij').focus()}})});
+ ok.addEventListener('click',function(e){
+  if(Date.now()-tOtw<600){if(e.target.closest('a'))e.preventDefault();if(!e.target.closest('.zamknij'))return}
+  if(e.target===ok||e.target.closest('.zamknij'))zamknij()});
 }
 // formularz (wersja robocza)
 var f=d.getElementById('form');if(f)f.addEventListener('submit',function(e){e.preventDefault();d.getElementById('ok').hidden=false});

@@ -130,14 +130,15 @@ p{margin:0}
 .linie li.on b{color:var(--em)}
 @media (max-width:860px){.prom{grid-template-columns:minmax(0,1fr)}.prom .lewa{position:static}.linie{padding:8px 0 0}}
 .tablica{position:relative;margin-top:clamp(36px,4vw,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:20px 0 30px}
-.kartka{position:relative;text-align:left;font:inherit;color:inherit;border:0;cursor:pointer;border-radius:var(--r);padding:clamp(24px,2.2vw,38px);min-height:clamp(330px,26vw,440px);margin-right:-12%;box-shadow:0 24px 40px -22px rgba(17,40,74,.55),0 2px 4px rgba(17,40,74,.12);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;display:flex;flex-direction:column;align-items:flex-start}
+.kartka{position:relative;touch-action:manipulation;-webkit-tap-highlight-color:transparent;text-align:left;font:inherit;color:inherit;border:0;cursor:pointer;border-radius:var(--r);padding:clamp(24px,2.2vw,38px);min-height:clamp(330px,26vw,440px);margin-right:-12%;box-shadow:0 24px 40px -22px rgba(17,40,74,.55),0 2px 4px rgba(17,40,74,.12);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;display:flex;flex-direction:column;align-items:flex-start}
 .kartka:nth-child(1){background:var(--navy);color:#fff;transform:rotate(-3deg);z-index:1}
 .kartka:nth-child(2){background:#fff;transform:rotate(2deg) translateY(18px);z-index:2}
 .kartka:nth-child(3){background:var(--btn);color:#fff;transform:rotate(-1.5deg) translateY(-6px);z-index:3}
 .kartka:nth-child(4){background:var(--deep);color:#fff;transform:rotate(3deg) translateY(12px);z-index:4;margin-right:0}
 .kartka::before{content:"";position:absolute;top:-12px;left:50%;width:92px;height:26px;margin-left:-46px;background:rgba(255,255,255,.55);border-radius:4px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
 .kartka:nth-child(2)::before{background:rgba(6,151,214,.35)}
-.kartka:hover,.kartka:focus-visible{transform:rotate(0) translateY(-14px) scale(1.03);z-index:6;box-shadow:0 36px 60px -26px rgba(17,40,74,.6)}
+@media (hover:hover){.kartka:hover{transform:rotate(0) translateY(-14px) scale(1.03);z-index:6;box-shadow:0 36px 60px -26px rgba(17,40,74,.6)}}
+.kartka:focus-visible{transform:rotate(0) translateY(-14px) scale(1.03);z-index:6;box-shadow:0 36px 60px -26px rgba(17,40,74,.6)}
 .kartka:focus-visible{outline:3px solid var(--em);outline-offset:4px}
 .kartka .nr{font-size:clamp(44px,3.6vw,72px);font-weight:800;line-height:.9;letter-spacing:-.04em;opacity:.9}
 .kartka h3{margin-top:18px;font-size:clamp(22px,1.7vw,32px);max-width:12ch}
@@ -152,10 +153,11 @@ p{margin:0}
 .kartka:nth-child(3){transform:rotate(-1deg)}
 .kartka:nth-child(4){transform:rotate(1.5deg);margin-bottom:0;padding-bottom:30px}
 .kartka p{max-width:none}
-.kartka:hover,.kartka:focus-visible{transform:translateY(-6px)}
+.kartka:focus-visible{transform:translateY(-6px)}
 }
-.okno{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px;background:rgba(10,24,44,.55);opacity:0;visibility:hidden;transition:.25s}
-.okno.on{opacity:1;visibility:visible}
+.okno{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px;background:rgba(10,24,44,.55);opacity:0;visibility:hidden;pointer-events:none;touch-action:manipulation;transition:.25s}
+.okno.on{opacity:1;visibility:visible;pointer-events:auto}
+.okno.swieze .in a{pointer-events:none}
 .okno .in{position:relative;width:min(760px,100%);max-height:calc(100svh - 32px);overflow:auto;border-radius:26px;padding:clamp(28px,4vw,52px);background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);transform:translateY(24px) rotate(-1.5deg) scale(.96);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .okno.on .in{transform:none}
 .okno .in.c1{background:var(--navy);color:#fff}.okno .in.c3{background:var(--btn);color:#fff}.okno .in.c4{background:var(--deep);color:#fff}
@@ -425,6 +427,6 @@ Strona używa niezbędnych plików cookies. Za Twoją zgodą możemy też używa
 <div id="ck-ust" hidden><label><input type="checkbox" checked disabled> Niezbędne (zawsze aktywne)</label><label><input type="checkbox" id="ck-stat"> Statystyczne</label></div>
 <div class="akc"><button class="tak" data-c="all">Akceptuję wszystkie</button><button data-c="min">Tylko niezbędne</button><button data-c="ust" id="ck-btn">Ustawienia</button></div></div>
 <script>try{if(!localStorage.getItem('ck'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}</script>
-<script src="../app.js" defer></script>
+<script src="../app.js?v=3011" defer></script>
 </body>
 </html>
