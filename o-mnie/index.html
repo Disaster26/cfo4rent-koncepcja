@@ -264,6 +264,13 @@ p{margin:0}
 @media (max-width:1000px){.kroki{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.kroki{grid-template-columns:minmax(0,1fr)}}
 .miejsce-foto{border-radius:var(--r);border:2px dashed #b8c4d2;background:var(--g);aspect-ratio:4/5;display:grid;place-items:center;text-align:center;color:var(--mut);font-weight:600;padding:24px}
+.omnie{--og:clamp(32px,5vw,96px);display:grid;grid-template-columns:calc((var(--w) - var(--og)) / 4) minmax(0,62ch);gap:var(--og);align-items:start}
+.omnie-foto{position:sticky;top:calc(var(--hh) + 24px)}
+.omnie-foto img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.omnie .miejsce-foto{padding:16px;font-size:15px}
+.omnie-tekst p{color:var(--mut)}
+@media (max-width:1100px){.omnie{grid-template-columns:minmax(190px,24%) minmax(0,62ch);--og:clamp(28px,4vw,48px)}}
+@media (max-width:640px){.omnie{grid-template-columns:minmax(0,1fr);gap:28px}.omnie-foto{position:static;width:min(50%,240px)}.omnie .miejsce-foto{font-size:14px;padding:12px}}
 .kont{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,5vw,96px);align-items:start}
 form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
 label{display:block;font-weight:600;font-size:15px}
@@ -393,12 +400,14 @@ textarea{min-height:150px;resize:vertical}
 </div></header>
 <main id="tresc">
 <section class="ph"><div class="wrap"><nav class="okr" aria-label="Ścieżka"><a href="../">Strona główna</a><span aria-current="page">O mnie</span></nav><h1>Tomasz Ciemała</h1><p class="lead">Zewnętrzny dyrektor i kontroler finansowy. Właściciel CFO4rent.</p></div></section>
-<section class="sec"><div class="wrap dwa">
-<div class="miejsce-foto">Miejsce na zdjęcie<br>(portret albo zdjęcie przy pracy)</div>
-<div class="tresc"><h2>Finanse firmy w jednych rękach</h2>
-<p class="lead">Pomagam mikro, małym i średnim firmom zarządzać finansami tak, jak robią to duże przedsiębiorstwa: z planem przepływów, budżetem i raportami dla zarządu.</p>
-<p>Pracuję u klienta na miejscu, na Górnym Śląsku, Podbeskidziu i Śląsku Cieszyńskim. Na co dzień korzystam z Excela, raportów, dashboardów i prezentacji, a coraz więcej pracy automatyzuję na danych z systemów finansowo-księgowych i narzędziach AI.</p>
-<p>Współpraca rozliczana jest według rzeczywistego zaangażowania: od pół dnia w tygodniu, przez kilka dni, do pełnego wymiaru, albo za konkretny projekt.</p>
+<section class="sec"><div class="wrap omnie">
+<div class="omnie-foto"><div class="miejsce-foto">Miejsce na zdjęcie<br>(portret albo zdjęcie przy pracy)</div></div>
+<div class="tresc omnie-tekst"><h2>O mnie</h2>
+<p>Od ponad 20 lat zajmuję się finansami przedsiębiorstw, łącząc wiedzę analityczną z praktycznym doświadczeniem w zarządzaniu. Pracowałem jako kontroler finansowy, dyrektor finansowy, członek zarządu oraz prezes spółek działających w Polsce i w Niemczech. Dzięki temu patrzę na finanse nie tylko przez pryzmat liczb, lecz przede wszystkim ich wpływu na bezpieczeństwo, rentowność i rozwój biznesu.</p>
+<p>Wspieram właścicieli i zarządy firm, które potrzebują profesjonalnego zarządzania finansami, ale nie zawsze wymagają zatrudnienia dyrektora finansowego w pełnym wymiarze. Pomagam uporządkować raportowanie zarządcze, budżetowanie i controlling, poprawić płynność finansową, kontrolować koszty oraz oceniać rentowność produktów, projektów i całych obszarów działalności.</p>
+<p>Doświadczenie zdobywałem w firmach produkcyjnych i handlowych, między innymi z branży FMCG, automotive oraz ochrony zdrowia. Uczestniczyłem w procesach restrukturyzacji, refinansowania, integracji podmiotów i zakładów produkcyjnych, tworzeniu systemów raportowania oraz przejęciach przedsiębiorstw. Pracowałem również w międzynarodowych grupach kapitałowych i odpowiadałem za finanse spółki giełdowej.</p>
+<p>Nie ograniczam się do przygotowania analiz. Wyjaśniam, co wynika z liczb, wskazuję możliwe rozwiązania i pomagam przełożyć podjęte decyzje na konkretne działania. Moją rolą jest dostarczenie rzetelnej informacji finansowej, bez niepotrzebnego komplikowania procesów.</p>
+<p>Stawiam na partnerską współpracę, rzetelność i rozwiązania, które można wykorzystać w codziennym zarządzaniu. Nie dostarczam kolejnego raportu do archiwum. Dostarczam informacje, które pomagają podejmować lepsze i bezpieczniejsze decyzje biznesowe oraz uzyskać większą kontrolę nad biznesem.</p>
 <a class="wiecej" href="../wspolpraca/">Jak wygląda współpraca</a></div>
 </div></section>
 <section class="sec"><div class="wrap"><div class="cta-pas wej"><div><h2>Porozmawiajmy o finansach Twojej firmy</h2><p>Napisz kilka zdań o firmie i o tym, co chcesz uporządkować, albo po prostu zadzwoń lub napisz na WhatsApp. Odpowiem i zaproponuję wymiar współpracy.</p></div>
