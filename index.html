@@ -61,10 +61,11 @@ p{margin:0}
 .nav{position:fixed;top:var(--hh);left:16px;right:16px;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 18px 20px;border-radius:18px;box-shadow:var(--sh);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.2s;max-height:calc(100svh - var(--hh) - 16px);overflow:auto}
 .nav>a,.nav .dd>a{display:block;font-size:18px;padding:13px 0;border-bottom:1px solid var(--line)}
 .nav a[aria-current="page"],.nav .dd.on>a{color:var(--btn);border-color:var(--line)}
-.dd .sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;padding:4px 0 6px 6px;min-width:0;background:none}
+.dd .sub{position:static;opacity:1;visibility:inherit;transform:none;box-shadow:none;padding:4px 0 6px 6px;min-width:0;background:none}
 .dd .sub a{padding:9px 6px;font-size:16px}
 .nav .btn{margin-top:16px;min-height:54px;display:flex;border-bottom:0}
 .dd{display:block}
+.top:not(.open) .nav,.top:not(.open) .nav *{pointer-events:none}
 .top.open .nav{transform:none;opacity:1;visibility:visible}
 .top.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .top.open .burger span:nth-child(2){opacity:0}
