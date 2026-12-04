@@ -12,6 +12,7 @@
 - [wspolpraca/](https://cfo4rent.pl/wspolpraca/)
 - [obszar-dzialania/](https://cfo4rent.pl/obszar-dzialania/)
 - [o-mnie/](https://cfo4rent.pl/o-mnie/)
+- [blog/](https://cfo4rent.pl/blog/)
 - [kontakt/](https://cfo4rent.pl/kontakt/)
 - [polityka-prywatnosci/](https://cfo4rent.pl/polityka-prywatnosci/)
 

@@ -40,3 +40,5 @@ c.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)re
 var co=d.getElementById('ck-open');if(co)co.addEventListener('click',function(){c.hidden=false});
 d.getElementById('rok').textContent=new Date().getFullYear();
 })();
+// film YouTube: lekka miniatura, odtwarzacz dopiero po kliknieciu
+document.querySelectorAll('.yt').forEach(function(y){var b=y.querySelector('button');if(b)b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+y.dataset.yt+'?autoplay=1&rel=0';f.title=y.dataset.t;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';y.innerHTML='';y.appendChild(f);f.focus()})});

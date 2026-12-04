@@ -391,7 +391,57 @@ textarea{min-height:150px;resize:vertical}
 @media (max-width:1100px){.wa-ikona+.tel-ikona{margin-left:0}}
 @media (max-width:400px){.logo img{height:30px}.burger{width:42px;padding:10px 8px;margin-left:0}.top .bar{padding:0 4px 0 12px}}
 .nw{white-space:nowrap}
-@media (min-width:1100px){.lead.jedna,.hyb.jedna{max-width:none}.cta-pas p{max-width:none}.nw-d{white-space:nowrap}}a[href^="tel:"],.tel-btn,.tel-btn span,.btn.obrys-j{white-space:nowrap}</style>
+@media (min-width:1100px){.lead.jedna,.hyb.jedna{max-width:none}.cta-pas p{max-width:none}.nw-d{white-space:nowrap}}a[href^="tel:"],.tel-btn,.tel-btn span,.btn.obrys-j{white-space:nowrap}
+.typy{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.wpisy{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.wpis-k{display:flex;flex-direction:column;background:#fff;border-radius:var(--r);overflow:hidden;text-decoration:none;box-shadow:0 1px 2px rgba(17,40,74,.08);transition:transform .25s,box-shadow .25s}
+.wpis-k:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.wpis-k figure{margin:0;position:relative;overflow:hidden}
+.wpis-k img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.wpis-k:hover img{transform:scale(1.04)}
+.wpis-k>div{padding:clamp(22px,2.4vw,40px);display:flex;flex-direction:column}
+.wpis-k h2{font-size:clamp(22px,1.7vw,32px);line-height:1.18;margin-top:10px}
+.wpis-k h2+p{margin-top:14px;color:var(--mut)}
+.wpis-k .wiecej{margin-top:auto;padding-top:22px}
+.znacznik{position:absolute;left:16px;top:16px;background:var(--em);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut)}
+.meta b{color:var(--btn)}
+.meta.jasna{color:#d6e2ee;margin-bottom:14px}.meta.jasna b{color:var(--em2)}
+.zaw{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.zaw li{font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--g);color:var(--navy)}
+@media (min-width:901px){.wpis-k:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.wpis-k:first-child img{height:100%;aspect-ratio:auto;min-height:380px}.wpis-k:first-child>div{justify-content:center}}
+.ph h1.wpis-h{max-width:24ch;font-size:clamp(30px,3.2vw,60px)}
+.artykul{max-width:780px;margin:0 auto}
+.artykul h2{font-size:clamp(24px,1.9vw,34px);margin-top:clamp(40px,4vw,60px)}
+.artykul h2+p{margin-top:14px}
+.artykul>p{margin-top:16px}
+.artykul .lista{margin-top:18px}
+.przyklad{padding:16px 20px;border-radius:16px;background:#fff6e0;border-left:4px solid #e0a100;color:#5a4300;font-size:.96em;margin-bottom:30px}
+.przyklad strong{display:block;color:#3d2d00}
+.et{display:block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--btn)}
+.link-k{margin-top:34px;padding:22px 24px;border-radius:var(--r);background:var(--g);border:1px solid var(--line)}
+.link-k a{display:inline-block;margin-top:8px;font-weight:800;font-size:1.1em;color:var(--navy);text-underline-offset:4px}
+.link-k p{margin-top:8px;color:var(--mut)}
+.link-k .dom{display:block;margin-top:10px;font-size:14px;color:var(--mut)}
+.yt{margin-top:22px;border-radius:var(--r);overflow:hidden;background:var(--deep);aspect-ratio:16/9;position:relative}
+.yt button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.yt button:focus-visible{outline:3px solid var(--em2);outline-offset:-3px}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,40,74,.15) 0%,rgba(17,40,74,.9) 100%)}
+.yt-p{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:clamp(60px,9vw,84px);z-index:1;transition:transform .2s}
+.yt button:hover .yt-p{transform:translate(-50%,-50%) scale(1.08)}
+.yt-t{position:absolute;left:0;right:0;bottom:0;padding:clamp(14px,2vw,24px);color:#fff;z-index:1}
+.yt-t b{display:block;font-size:clamp(15px,1.1vw,19px);line-height:1.3}
+.yt-t small{display:block;margin-top:4px;color:#d6e2ee;font-size:13px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pdf-k{margin-top:34px;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:center;padding:clamp(18px,2vw,26px);border-radius:var(--r);background:var(--g)}
+.pdf-pod{display:block;border-radius:12px;overflow:hidden;box-shadow:0 10px 26px -14px rgba(17,40,74,.5);background:#fff;transition:transform .25s}
+.pdf-pod:hover{transform:translateY(-3px)}
+.pdf-k h3{margin-top:8px}
+.pdf-k h3+p{margin-top:6px;font-size:15px}
+.pdf-k .akcje{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:18px}
+.pdf-k .akcje .wiecej{margin-top:0}
+@media (max-width:700px){.pdf-k{grid-template-columns:minmax(0,1fr)}.pdf-k .btn{width:100%}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://cfo4rent.pl/#firma", "name": "CFO4rent Tomasz Ciemała", "description": "Zewnętrzny dyrektor finansowy i kontroler finansowy dla mikro, małych i średnich firm.", "url": "https://cfo4rent.pl/", "email": "kontakt@cfo4rent.pl", "logo": "https://cfo4rent.pl/img/logo.svg", "image": "https://cfo4rent.pl/img/hero-1600.webp", "founder": {"@type": "Person", "name": "Tomasz Ciemała"}, "address": {"@type": "PostalAddress", "streetAddress": "ul. Smugowa 24A", "postalCode": "40-750", "addressLocality": "Katowice", "addressCountry": "PL"}, "areaServed": [{"@type": "City", "name": "Katowice"}, {"@type": "City", "name": "Gliwice"}, {"@type": "City", "name": "Zabrze"}, {"@type": "City", "name": "Jaworzno"}, {"@type": "City", "name": "Oświęcim"}, {"@type": "City", "name": "Wodzisław Śląski"}, {"@type": "City", "name": "Tychy"}, {"@type": "City", "name": "Mikołów"}, {"@type": "City", "name": "Rybnik"}, {"@type": "City", "name": "Żory"}, {"@type": "City", "name": "Jastrzębie-Zdrój"}, {"@type": "City", "name": "Pszczyna"}, {"@type": "City", "name": "Bielsko-Biała"}, {"@type": "City", "name": "Żywiec"}, {"@type": "City", "name": "Cieszyn"}, {"@type": "City", "name": "Skoczów"}, {"@type": "City", "name": "Ustroń"}, {"@type": "City", "name": "Wisła"}, {"@type": "AdministrativeArea", "name": "Górny Śląsk"}, {"@type": "AdministrativeArea", "name": "Podbeskidzie"}, {"@type": "AdministrativeArea", "name": "Śląsk Cieszyński"}], "vatID": "PL5481079459", "telephone": "+48 780 93 11 53"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://cfo4rent.pl/"}, {"@type": "ListItem", "position": 2, "name": "Zakres", "item": "https://cfo4rent.pl/zakres/"}]}</script>
 </head>
 <body>
@@ -400,7 +450,7 @@ textarea{min-height:150px;resize:vertical}
 <a class="logo" href="../" aria-label="CFO4rent - strona główna"><img src="../img/logo.svg" width="140" height="31" alt="CFO4rent - trust is gained"></a>
 <a class="tel-ikona wa-ikona" href="https://wa.me/48780931153?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20cfo4rent.pl" target="_blank" rel="noopener" aria-label="Napisz na WhatsApp"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.07.9.9-3-.2-.31a8.2 8.2 0 1 1 6.87 3.74zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.85 2.03c0 1.2.87 2.36 1 2.52.12.17 1.71 2.62 4.15 3.67 1.54.67 2.15.72 2.92.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.47-.29z"/></svg></a><a class="tel-ikona" href="tel:+48780931153" aria-label="Zadzwoń: +48 780 93 11 53"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></a>
 <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
-<nav class="nav" id="nav" aria-label="Menu główne"><div class="dd on"><a href="../zakres/" aria-current="page">Zakres</a><div class="sub"><a href="../finanse-strategiczne/"><b>01</b>Finanse strategiczne</a><a href="../finanse-operacyjne/"><b>02</b>Finanse operacyjne</a><a href="../kontroling/"><b>03</b>Kontroling</a><a href="../analizy-finansowe/"><b>04</b>Analizy finansowe</a></div></div><a href="../wspolpraca/">Współpraca</a><a href="../obszar-dzialania/">Obszar działania</a><a href="../o-mnie/">O mnie</a><a href="../kontakt/">Kontakt</a><div class="nav-cta"><a class="btn" href="../kontakt/">Opisz sytuację firmy</a><a class="btn obrys tel-btn" href="tel:+48780931153" aria-label="Zadzwoń: +48 780 93 11 53"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>+48 780 93 11 53</span></a><a class="btn obrys wa-btn" href="https://wa.me/48780931153?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20cfo4rent.pl" target="_blank" rel="noopener" aria-label="Napisz na WhatsApp"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.07.9.9-3-.2-.31a8.2 8.2 0 1 1 6.87 3.74zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.85 2.03c0 1.2.87 2.36 1 2.52.12.17 1.71 2.62 4.15 3.67 1.54.67 2.15.72 2.92.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.47-.29z"/></svg><span>WhatsApp</span></a></div></nav>
+<nav class="nav" id="nav" aria-label="Menu główne"><div class="dd on"><a href="../zakres/" aria-current="page">Zakres</a><div class="sub"><a href="../finanse-strategiczne/"><b>01</b>Finanse strategiczne</a><a href="../finanse-operacyjne/"><b>02</b>Finanse operacyjne</a><a href="../kontroling/"><b>03</b>Kontroling</a><a href="../analizy-finansowe/"><b>04</b>Analizy finansowe</a></div></div><a href="../wspolpraca/">Współpraca</a><a href="../obszar-dzialania/">Obszar działania</a><a href="../o-mnie/">O mnie</a><a href="../blog/">Blog</a><a href="../kontakt/">Kontakt</a><div class="nav-cta"><a class="btn" href="../kontakt/">Opisz sytuację firmy</a><a class="btn obrys tel-btn" href="tel:+48780931153" aria-label="Zadzwoń: +48 780 93 11 53"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>+48 780 93 11 53</span></a><a class="btn obrys wa-btn" href="https://wa.me/48780931153?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20cfo4rent.pl" target="_blank" rel="noopener" aria-label="Napisz na WhatsApp"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.07.9.9-3-.2-.31a8.2 8.2 0 1 1 6.87 3.74zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.55.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.85 2.03c0 1.2.87 2.36 1 2.52.12.17 1.71 2.62 4.15 3.67 1.54.67 2.15.72 2.92.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.47-.29z"/></svg><span>WhatsApp</span></a></div></nav>
 </div></header>
 <main id="tresc">
 <section class="ph"><div class="wrap"><nav class="okr" aria-label="Ścieżka"><a href="../">Strona główna</a><span aria-current="page">Zakres</span></nav><h1>Zakres usług dyrektora finansowego</h1><p class="lead">Cztery obszary finansów, które w dużych firmach prowadzi osobny dział. U Ciebie zajmuję się nimi w wymiarze, jakiego firma potrzebuje.</p></div></section>
@@ -416,7 +466,7 @@ textarea{min-height:150px;resize:vertical}
 <div><a class="logo" href="../" aria-label="CFO4rent"><img src="../img/logo-negatyw.svg" width="140" height="31" alt="CFO4rent - trust is gained" loading="lazy"></a>
 <p>Zewnętrzny dyrektor i kontroler finansowy dla mikro, małych i średnich firm. Pracuję u klienta na miejscu: Górny Śląsk, Podbeskidzie, Śląsk Cieszyński.</p></div>
 <div><h2>Zakres</h2><a href="../finanse-strategiczne/">Finanse strategiczne</a><a href="../finanse-operacyjne/">Finanse operacyjne</a><a href="../kontroling/">Kontroling</a><a href="../analizy-finansowe/">Analizy finansowe</a></div>
-<div><h2>Strona</h2><a href="../wspolpraca/">Współpraca</a><a href="../obszar-dzialania/">Obszar działania</a><a href="../o-mnie/">O mnie</a><a href="../kontakt/">Kontakt</a></div>
+<div><h2>Strona</h2><a href="../wspolpraca/">Współpraca</a><a href="../obszar-dzialania/">Obszar działania</a><a href="../o-mnie/">O mnie</a><a href="../blog/">Blog</a><a href="../kontakt/">Kontakt</a></div>
 <div><h2>Kontakt</h2><a href="mailto:kontakt@cfo4rent.pl">kontakt@cfo4rent.pl</a><span>tel. <a href="tel:+48780931153">+48 780 93 11 53</a></span><a href="https://wa.me/48780931153?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20cfo4rent.pl" target="_blank" rel="noopener">WhatsApp</a><span>Adres korespondencyjny:<br>ul. Smugowa 24A, <span class="nw">40-750 Katowice</span></span></div>
 </div>
 <div class="dol"><span>&copy; <span id="rok">2026</span> CFO4rent Tomasz Ciemała &middot; <a href="../polityka-prywatnosci/">Polityka prywatności</a> &middot; <button type="button" id="ck-open">Ustawienia cookies</button> &middot; Zdjęcia poglądowe</span>
@@ -428,6 +478,6 @@ Strona używa niezbędnych plików cookies. Za Twoją zgodą możemy też używa
 <div id="ck-ust" hidden><label><input type="checkbox" checked disabled> Niezbędne (zawsze aktywne)</label><label><input type="checkbox" id="ck-stat"> Statystyczne</label></div>
 <div class="akc"><button class="tak" data-c="all">Akceptuję wszystkie</button><button data-c="min">Tylko niezbędne</button><button data-c="ust" id="ck-btn">Ustawienia</button></div></div>
 <script>try{if(!localStorage.getItem('ck'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}</script>
-<script src="../app.js?v=3011" defer></script>
+<script src="../app.js?v=0412" defer></script>
 </body>
 </html>
